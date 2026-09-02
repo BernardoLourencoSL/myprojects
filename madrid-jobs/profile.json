@@ -59,6 +59,28 @@
       ]
     },
     {
+      "label": "Builder seat",
+      "weight": 8,
+      "title_weight": 10,
+      "terms": [
+        "from scratch",
+        "from zero",
+        "build the function",
+        "first marketing hire",
+        "first marketer",
+        "founding",
+        "greenfield",
+        "0 to 1",
+        "zero to one",
+        "stand up the team",
+        "desde cero",
+        "crear el area",
+        "primer marketer",
+        "build and scale",
+        "set up the marketing"
+      ]
+    },
+    {
       "label": "Go-to-market",
       "weight": 4,
       "title_weight": 12,
@@ -299,6 +321,21 @@
         "phantom shares",
         "participaciones"
       ]
+    },
+    {
+      "code": "inherits_large_team",
+      "terms": [
+        "team of 10",
+        "team of 11",
+        "team of 12",
+        "team of 15",
+        "large team",
+        "large marketing organization",
+        "multi-country team",
+        "regional marketing teams",
+        "equipo de 10",
+        "equipo de 12"
+      ]
     }
   ],
   "title_penalties": [
@@ -310,7 +347,8 @@
         "specialist",
         "executive",
         "coordinator",
-        "responsable"
+        "responsable",
+        "product marketing manager"
       ],
       "unless": [
         "head of",

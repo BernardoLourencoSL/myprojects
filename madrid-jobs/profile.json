@@ -48,7 +48,14 @@
         "founding",
         "co-founder",
         "responsable",
-        "jefe de"
+        "jefe de",
+        "head of growth",
+        "head of marketing",
+        "head of go to market",
+        "director of marketing",
+        "vp marketing",
+        "gtm lead",
+        "founding marketer"
       ]
     },
     {
@@ -291,6 +298,29 @@
         "stock options",
         "phantom shares",
         "participaciones"
+      ]
+    }
+  ],
+  "title_penalties": [
+    {
+      "label": "sub-target level",
+      "weight": 10,
+      "terms": [
+        "manager",
+        "specialist",
+        "executive",
+        "coordinator",
+        "responsable"
+      ],
+      "unless": [
+        "head of",
+        "director",
+        "vp",
+        "chief",
+        "founding",
+        "lead",
+        "principal",
+        "senior manager"
       ]
     }
   ]

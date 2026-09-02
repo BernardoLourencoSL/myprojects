@@ -93,6 +93,14 @@ def score_job(job: Job, profile: dict[str, Any]) -> Job:
             points += weight * min(len(in_body), 3)
             reasons.append(f"{label}: {', '.join(in_body[:4])}")
 
+    # Title-only penalties. "Manager" in a job description is meaningless noise;
+    # "Manager" in the title is a level statement. The two must not share a rule.
+    for pen in profile.get("title_penalties", []):
+        hit = _hits(title, pen.get("terms", []))
+        if hit and not _hits(title, pen.get("unless", [])):
+            points -= float(pen.get("weight", 8))
+            reasons.append(f"Below target level: title is {', '.join(hit[:2])}, not head or director")
+
     for pen in profile.get("penalties", []):
         hit = _hits(body, pen.get("terms", []))
         if hit:

@@ -1,0 +1,253 @@
+{
+  "_note": "Tuned from the GTM + creative-direction profile. Edit weights freely: scoring is data, not code.",
+  "target_cities": [
+    "Madrid",
+    "Remote"
+  ],
+  "remote_ok": true,
+  "salary_floor_eur": 75000,
+  "years_filter_threshold": 12,
+  "band_strong": 52,
+  "band_possible": 32,
+  "band_weak": 18,
+  "seniority_exclude": [
+    "intern",
+    "internship",
+    "becario",
+    "becaria",
+    "practicas",
+    "trainee",
+    "junior",
+    "jr",
+    "assistant",
+    "asistente",
+    "entry level",
+    "graduate",
+    "sdr",
+    "bdr",
+    "sales development representative",
+    "teleoperador"
+  ],
+  "signals": [
+    {
+      "label": "Level",
+      "weight": 6,
+      "title_weight": 16,
+      "terms": [
+        "head of",
+        "director",
+        "directora",
+        "vp",
+        "vice president",
+        "chief",
+        "cmo",
+        "cco",
+        "cro",
+        "lead",
+        "principal",
+        "founding",
+        "co-founder",
+        "responsable",
+        "jefe de"
+      ]
+    },
+    {
+      "label": "Go-to-market",
+      "weight": 4,
+      "title_weight": 12,
+      "terms": [
+        "go to market",
+        "gtm",
+        "growth",
+        "commercial strategy",
+        "revenue",
+        "business development",
+        "partnerships",
+        "alianzas",
+        "expansion",
+        "market entry",
+        "monetisation",
+        "monetization",
+        "pricing",
+        "estrategia comercial",
+        "desarrollo de negocio",
+        "crecimiento",
+        "ingresos",
+        "expansion internacional",
+        "alianzas estrategicas",
+        "captacion"
+      ]
+    },
+    {
+      "label": "Creative and brand direction",
+      "weight": 4,
+      "title_weight": 12,
+      "terms": [
+        "creative direction",
+        "creative director",
+        "brand",
+        "marca",
+        "positioning",
+        "narrative",
+        "storytelling",
+        "content strategy",
+        "brand strategy",
+        "comunicacion",
+        "communications",
+        "direccion creativa",
+        "direccion de marca",
+        "posicionamiento",
+        "narrativa",
+        "contenidos",
+        "publicidad"
+      ]
+    },
+    {
+      "label": "Sector affinity",
+      "weight": 5,
+      "title_weight": 6,
+      "terms": [
+        "mobility",
+        "movilidad",
+        "sustainability",
+        "sostenibilidad",
+        "climate",
+        "descarbonizacion",
+        "decarbonisation",
+        "energy",
+        "energia",
+        "smart city",
+        "urban",
+        "deep tech",
+        "aerospace",
+        "engineering",
+        "sports",
+        "deporte",
+        "football",
+        "futbol",
+        "public sector",
+        "sector publico",
+        "b2g",
+        "govtech",
+        "infrastructure",
+        "transporte"
+      ]
+    },
+    {
+      "label": "Structural fit",
+      "weight": 3,
+      "title_weight": 4,
+      "terms": [
+        "b2b",
+        "enterprise",
+        "scale up",
+        "scaleup",
+        "series a",
+        "series b",
+        "cross functional",
+        "stakeholder",
+        "consultative",
+        "strategy",
+        "estrategia",
+        "product marketing",
+        "transformacion",
+        "innovacion",
+        "consultoria estrategica",
+        "cliente corporativo"
+      ]
+    },
+    {
+      "label": "Language fit",
+      "weight": 3,
+      "title_weight": 3,
+      "terms": [
+        "spanish",
+        "espanol",
+        "english",
+        "ingles",
+        "portuguese",
+        "portugues",
+        "bilingual"
+      ]
+    }
+  ],
+  "penalties": [
+    {
+      "label": "quota-carrying individual contributor",
+      "weight": 8,
+      "terms": [
+        "cold calling",
+        "puerta fria",
+        "quota",
+        "cuota de ventas",
+        "door to door",
+        "call centre",
+        "call center"
+      ]
+    },
+    {
+      "label": "agency account service",
+      "weight": 5,
+      "terms": [
+        "account executive agency",
+        "ejecutivo de cuentas",
+        "account manager agencia",
+        "traffic manager"
+      ]
+    },
+    {
+      "label": "deep technical stack ownership",
+      "weight": 6,
+      "terms": [
+        "kubernetes",
+        "terraform",
+        "react native",
+        "machine learning engineer",
+        "data engineer",
+        "devops"
+      ]
+    }
+  ],
+  "flags": [
+    {
+      "code": "team_management_claim",
+      "terms": [
+        "manage a team",
+        "team management",
+        "gestionar un equipo",
+        "liderar un equipo",
+        "people management",
+        "direct reports",
+        "line management"
+      ]
+    },
+    {
+      "code": "native_spanish_required",
+      "terms": [
+        "native spanish",
+        "espanol nativo",
+        "nativo espanol",
+        "c2 spanish",
+        "mother tongue spanish"
+      ]
+    },
+    {
+      "code": "onsite_only",
+      "terms": [
+        "100% presencial",
+        "fully onsite",
+        "on site 5 days",
+        "presencial cinco dias"
+      ]
+    },
+    {
+      "code": "equity_offered",
+      "terms": [
+        "equity",
+        "stock options",
+        "phantom shares",
+        "participaciones"
+      ]
+    }
+  ]
+}

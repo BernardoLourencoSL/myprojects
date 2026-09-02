@@ -75,7 +75,16 @@
         "ingresos",
         "expansion internacional",
         "alianzas estrategicas",
-        "captacion"
+        "captacion",
+        "product marketing",
+        "marketing de producto",
+        "positioning",
+        "launch",
+        "lanzamiento",
+        "category creation",
+        "demand generation",
+        "growth marketing",
+        "adquisicion"
       ]
     },
     {
@@ -100,6 +109,41 @@
         "narrativa",
         "contenidos",
         "publicidad"
+      ]
+    },
+    {
+      "label": "AI and deep tech",
+      "weight": 7,
+      "title_weight": 14,
+      "terms": [
+        "artificial intelligence",
+        "inteligencia artificial",
+        "ai",
+        "ia",
+        "machine learning",
+        "aprendizaje automatico",
+        "llm",
+        "genai",
+        "generative ai",
+        "ia generativa",
+        "foundation model",
+        "mlops",
+        "data science",
+        "computer vision",
+        "nlp",
+        "robotics",
+        "robotica",
+        "semiconductor",
+        "quantum",
+        "cuantica",
+        "biotech",
+        "photonics",
+        "deep tech",
+        "deeptech",
+        "hard tech",
+        "r&d",
+        "spin off",
+        "spinoff"
       ]
     },
     {

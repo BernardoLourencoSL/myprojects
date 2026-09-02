@@ -14,6 +14,8 @@ from typing import Any
 from .models import Job, norm_city, norm_text
 
 BAND_STRONG, BAND_POSSIBLE, BAND_WEAK, BAND_NO = "STRONG", "POSSIBLE", "WEAK", "NO"
+# A thin capture that scores low has not been judged, it has not been read.
+BAND_UNKNOWN = "UNKNOWN"
 
 _YEARS = re.compile(r"(\d{1,2})\s*\+?\s*(?:years|yrs|anos|años|a[nñ]os)", re.IGNORECASE)
 _SALARY = re.compile(
@@ -136,6 +138,13 @@ def score_job(job: Job, profile: dict[str, Any]) -> Job:
         band = BAND_WEAK
     else:
         band = BAND_NO
+
+    # A hard gate returns early with NO, which is a verdict. Reaching here with a
+    # low score on a card that has no advert body is not a verdict: there was
+    # nothing to score. Say UNKNOWN so it surfaces for enrichment instead of
+    # being buried with the genuine rejections.
+    if "provisional_needs_enrichment" in flags and band in (BAND_NO, BAND_WEAK):
+        band = BAND_UNKNOWN
 
     job.score, job.band, job.reasons, job.flags = score, band, reasons, sorted(set(flags))
     return job

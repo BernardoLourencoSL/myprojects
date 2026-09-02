@@ -200,8 +200,8 @@ class Pipeline:
              "score": r["score"], "url": r["url"]}
             for r in self.store.list(status="NEW", limit=200)
             if "provisional_needs_enrichment" in json.loads(r["flags"] or "[]")
-            and r["band"] in ("STRONG", "POSSIBLE")
-        ][:10]
+            and r["band"] in ("STRONG", "POSSIBLE", "UNKNOWN")
+        ][:20]
 
         return {"as_of": now.isoformat(), "counts": self.store.counts(),
                 "overdue": overdue, "upcoming": upcoming[:10],

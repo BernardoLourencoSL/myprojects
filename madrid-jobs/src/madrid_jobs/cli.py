@@ -9,7 +9,7 @@ from pathlib import Path
 
 from .pipeline import Pipeline
 
-BANDS = {"STRONG": "***", "POSSIBLE": " **", "WEAK": "  *", "NO": "   "}
+BANDS = {"STRONG": "***", "POSSIBLE": " **", "UNKNOWN": "  ?", "WEAK": "  *", "NO": "   "}
 
 
 def _emit(data, as_json: bool, renderer=None) -> None:
@@ -29,7 +29,7 @@ def _render_rows(rows) -> None:
         band = r.get("band", "")
         print(f"{BANDS.get(band,'   ')} {r.get('score',0):5}  {r['fingerprint']:16}  "
               f"{(r['company'] or '')[:22]:22}  {(r['title'] or '')[:46]}")
-    print(f"\n{len(rows)} row(s). *** strong  ** possible  * weak")
+    print(f"\n{len(rows)} row(s). *** strong  ** possible  ? unread  * weak")
 
 
 def _render_actions(data) -> None:

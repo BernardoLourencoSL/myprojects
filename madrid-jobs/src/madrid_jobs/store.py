@@ -168,7 +168,7 @@ class Store:
         if band:
             sql += " AND band = ?"
             args.append(band)
-        sql += " ORDER BY CASE band WHEN 'STRONG' THEN 0 WHEN 'POSSIBLE' THEN 1 WHEN 'WEAK' THEN 2 ELSE 3 END, score DESC LIMIT ?"
+        sql += " ORDER BY CASE band WHEN 'STRONG' THEN 0 WHEN 'POSSIBLE' THEN 1 WHEN 'UNKNOWN' THEN 2 WHEN 'WEAK' THEN 3 ELSE 4 END, score DESC LIMIT ?"
         args.append(limit)
         return [dict(r) for r in self.db.execute(sql, args).fetchall()]
 
